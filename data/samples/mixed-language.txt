@@ -1,0 +1,84 @@
+INFORMED CONSENT FOR SURGICAL PROCEDURE
+手术知情同意书
+
+Patient Name/患者姓名：__________
+Gender/性别：____
+Age/年龄：____
+Department/科室：____
+
+DIAGNOSIS AND PROPOSED SURGERY/诊断及拟施手术
+Diagnosis/诊断：____________________
+Proposed Surgery/拟施手术：____________________
+Surgical Method/手术方式：____________________
+Anesthesia Method/麻醉方式：____________________
+
+PURPOSE OF SURGERY/手术目的
+
+The purpose of this surgery is to treat your medical condition, relieve symptoms, and restore health.
+本手术旨在治疗您的疾病，缓解症状，恢复健康。
+
+The physician has explained in detail the necessity of surgery, expected outcomes, and related risks.
+医生已详细向您说明手术的必要性、预期效果及相关风险。
+
+RISKS AND COMPLICATIONS/风险及并发症
+
+1. Anesthesia Risks/麻醉风险：
+   - Allergic reaction to anesthetic drugs/麻醉药物过敏反应
+   - Respiratory depression/呼吸抑制
+   - Cardiac arrhythmia/心律失常
+   - Cardiocerebral vascular accident during anesthesia/麻醉期间可能发生的心脑血管意外
+
+2. Surgical Risks/手术风险：
+   - Intraoperative bleeding, blood transfusion may be required/术中出血，可能需要输血
+   - Injury to surrounding blood vessels, nerves, or organs/术中损伤周围血管、神经或脏器
+   - Postoperative infection (wound infection, lung infection, urinary infection, etc.)/术后感染（切口感染、肺部感染、尿路感染等）
+   - Poor wound healing or dehiscence/切口愈合不良，裂开
+   - Postoperative hemorrhage requiring reoperation/术后出血，需要再次手术
+   - Organ dysfunction (heart, lung, liver, kidney, etc.)/脏器功能障碍（心、肺、肝、肾等）
+   - Thrombosis and embolism (pulmonary embolism, cerebral embolism, etc.)/血栓形成及栓塞（肺栓塞、脑栓塞等）
+   - Postoperative adhesions causing intestinal obstruction/术后粘连导致肠梗阻
+   - Special surgical site: unknown risks may exist/手术部位特殊：可能存在未知风险
+
+ALTERNATIVE TREATMENTS/替代治疗方案
+
+1. Conservative treatment/保守治疗
+2. Minimally invasive surgery/微创手术
+3. Other surgical treatments/其他手术治疗
+
+The physician has explained the advantages and disadvantages of each option. You have been fully informed and have chosen surgical treatment.
+医生已向您说明各种方案的利弊，您已充分了解并选择手术治疗。
+
+PATIENT STATEMENT/患者声明
+
+1. The physician has explained in detail the diagnosis, purpose of surgery, surgical method, anesthesia method, surgical risks, and alternative treatment options.
+   医生已向我详细介绍了病情、手术目的、手术方式、麻醉方式、手术风险及替代治疗方案。
+
+2. I fully understand the necessity of surgery, expected outcomes, and possible risks.
+   我已充分了解手术的必要性、预期效果及可能发生的风险。
+
+3. I understand there are certain risks associated with surgery, and complications may occur, which in severe cases may be life-threatening.
+   我理解手术存在一定风险，可能发生上述并发症，严重时可能危及生命。
+
+4. I authorize the physician to take necessary treatment measures in case of unexpected situations during surgery based on medical needs.
+   我授权医生在术中遇到意外情况时，根据病情需要采取必要的治疗措施。
+
+5. I declare that the information provided is true and accurate.
+   我声明所提供的信息真实准确。
+
+SIGNATURE/签名栏
+
+Patient Signature/患者签名：____________________
+Date/日期：____年__月__日__时__分
+
+Guardian/Next of kin Signature/监护人/近亲属签名：____________________（如适用/if applicable）
+Relationship/与患者关系：____________________
+Date/日期：____年__月__日__时__分
+
+PHYSICIAN STATEMENT/医生声明
+
+I have explained in detail the diagnosis, purpose of surgery, surgical method, anesthesia method, surgical risks, and alternative treatment options to the patient and family members. The patient and family members have been fully informed and have signed this consent form.
+本人已向患者及家属详细解释了病情、手术目的、手术方式、麻醉方式、手术风险及替代治疗方案，患者及家属已充分了解并签署本同意书。
+
+Attending Physician Signature/经治医生签名：____________________
+Supervising Physician Signature/上级医师签名：____________________
+Date/日期：____年__月__日__时__分

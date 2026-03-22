@@ -1,0 +1,55 @@
+{
+  "name": "consent-form-risk-sonar",
+  "version": "1.0.0",
+  "description": "知情同意书法律风险声纳 - 用 NLP + LLM 分析知情同意书文本，输出法律风险雷达图",
+  "main": "dist/index.js",
+  "bin": {
+    "consent-form-risk-sonar": "./dist/cli/index.js"
+  },
+  "scripts": {
+    "dev": "tsx src/cli/index.ts",
+    "serve": "tsx src/api/server.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "lint": "eslint src --ext .ts",
+    "test": "jest",
+    "clean": "rimraf dist coverage .cache"
+  },
+  "keywords": [
+    "consent-form",
+    "legal-risk",
+    "healthcare",
+    "nlp",
+    "llm"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.0",
+    "@types/cors": "^2.8.19",
+    "chart.js": "^4.4.0",
+    "cheerio": "^1.0.0-rc.12",
+    "commander": "^12.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.0",
+    "echarts": "^5.5.0",
+    "express": "^4.21.0",
+    "fuse.js": "^7.0.0",
+    "natural": "^6.10.4"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.21",
+    "@types/jest": "^30.0.0",
+    "@types/natural": "^5.1.5",
+    "@types/node": "^22.0.0",
+    "@typescript-eslint/eslint-plugin": "^8.0.0",
+    "@typescript-eslint/parser": "^8.0.0",
+    "eslint": "^9.0.0",
+    "jest": "^29.7.0",
+    "rimraf": "^6.0.0",
+    "ts-jest": "^29.2.0",
+    "ts-node": "^10.9.2",
+    "tsx": "^4.19.0",
+    "typescript": "^5.6.0"
+  }
+}

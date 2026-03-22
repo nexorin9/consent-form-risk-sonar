@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{TITLE}}</title>
+  <!-- ECharts CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/echarts@5.4.3/dist/echarts.min.js"></script>
+  <!-- 报告样式 -->
+  <link rel="stylesheet" href="report.css">
+  {{CUSTOM_CSS}}
+</head>
+<body>
+  <div class="report-container {{PRINTABLE_CLASS}}">
+    {{CONTENT}}
+  </div>
+
+  <script>
+    /**
+     * 初始化雷达图
+     */
+    document.addEventListener('DOMContentLoaded', function() {
+      var chartContainers = document.querySelectorAll('#radar-chart[data-chart-config]');
+      chartContainers.forEach(function(container) {
+        var configAttr = container.getAttribute('data-chart-config');
+        if (!configAttr) return;
+        try {
+          var config = JSON.parse(configAttr);
+          var chartDiv = document.createElement('div');
+          chartDiv.style.width = '600px';
+          chartDiv.style.height = '400px';
+          container.innerHTML = '';
+          container.appendChild(chartDiv);
+          var chart = echarts.init(chartDiv);
+          chart.setOption(config);
+        } catch (e) {
+          container.innerHTML = '<div class="chart-error">雷达图加载失败: ' + (e.message || '未知错误') + '</div>';
+        }
+      });
+    });
+  </script>
+</body>
+</html>

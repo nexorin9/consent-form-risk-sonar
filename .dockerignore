@@ -1,0 +1,56 @@
+# Dependencies
+node_modules
+npm-debug.log*
+
+# Build outputs
+dist
+build
+coverage
+.cache
+
+# IDE and editor
+.vscode
+.idea
+*.swp
+*.swo
+.DS_Store
+
+# Environment and secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Documentation (keep README)
+*.md
+!README.md
+
+# Git
+.git
+.gitignore
+
+# Logs
+logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.temp.*
+tmp
+temp
+
+# Test artifacts
+__pycache__
+.pytest_cache
+.mypy_cache
+.ruff_cache
+.jest-cache
+
+# OS files
+Thumbs.db
+
+# Round metadata (not needed in image)
+score.json
+progress.txt
+discoveries.md

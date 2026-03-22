@@ -1,0 +1,60 @@
+version: "3.8"
+
+services:
+  # Main API service
+  api:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: consent-risk-sonar-api
+    restart: unless-stopped
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - PORT=3000
+      - API_HOST=0.0.0.0
+      # Anthropic API key - set via env file or host environment
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+    env_file:
+      - .env
+    volumes:
+      # Mount for persistent data
+      - ./data:/app/data:ro
+      # Mount for custom config
+      - ./config.json:/app/config.json:ro
+    healthcheck:
+      test: ["CMD", "wget", "--no-verbose", "--tries=1", "--spider", "http://localhost:3000/api/health"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 10s
+    networks:
+      - consent-network
+
+  # CLI runner (for one-off analysis)
+  cli:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: consent-risk-sonar-cli
+    profiles:
+      - cli
+    command: ["node", "dist/cli/index.js", "--help"]
+    environment:
+      - NODE_ENV=production
+      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data:ro
+      - ./config.json:/app/config.json:ro
+      # Mount current directory for input/output files
+      - .:/workspace
+    working_dir: /workspace
+    networks:
+      - consent-network
+
+networks:
+  consent-network:
+    driver: bridge

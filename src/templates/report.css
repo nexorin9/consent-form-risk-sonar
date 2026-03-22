@@ -1,0 +1,498 @@
+/**
+ * 知情同意书法律风险分析报告样式
+ */
+
+/* ========== 基础重置 ========== */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* ========== 文档主体 ========== */
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #f5f5f5;
+  padding: 20px;
+}
+
+/* ========== 报告容器 ========== */
+.report-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+/* ========== 报告头部 ========== */
+.report-header {
+  background: linear-gradient(135deg, #1890ff 0%, #096dd9 100%);
+  color: white;
+  padding: 30px;
+}
+
+.report-header h1 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.header-info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 10px;
+}
+
+.info-item {
+  font-size: 14px;
+}
+
+.info-item .label {
+  font-weight: bold;
+  margin-right: 5px;
+}
+
+/* ========== 通用区块 ========== */
+.section {
+  padding: 25px 30px;
+  border-bottom: 1px solid #eee;
+}
+
+.section h2 {
+  font-size: 18px;
+  margin-bottom: 15px;
+  color: #1890ff;
+}
+
+.section h3 {
+  font-size: 15px;
+  margin: 15px 0 10px;
+  color: #333;
+}
+
+/* ========== 风险摘要卡片 ========== */
+.summary-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.card {
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 15px;
+  text-align: center;
+  border: 2px solid transparent;
+  transition: border-color 0.3s;
+}
+
+.card:hover {
+  border-color: #e6e6e6;
+}
+
+.card.overall-risk {
+  border-width: 2px;
+}
+
+.card-value {
+  font-size: 32px;
+  font-weight: bold;
+  color: #1890ff;
+}
+
+.card-label {
+  font-size: 12px;
+  color: #666;
+  margin-top: 5px;
+}
+
+.card-badge {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 12px;
+  color: white;
+  font-size: 12px;
+  margin-top: 8px;
+}
+
+/* ========== 维度评分条 ========== */
+.dimension-scores {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.dimension-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dimension-label {
+  width: 90px;
+  font-size: 13px;
+  text-align: right;
+}
+
+.dimension-bar-container {
+  flex: 1;
+  height: 20px;
+  background: #f0f0f0;
+  border-radius: 4px;
+  overflow: hidden;
+}
+
+.dimension-bar {
+  height: 100%;
+  transition: width 0.3s ease;
+  border-radius: 4px;
+}
+
+.dimension-value {
+  width: 50px;
+  text-align: right;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+/* ========== 雷达图容器 ========== */
+.radar-section .chart-container {
+  min-height: 400px;
+}
+
+.chart-placeholder {
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+  font-size: 14px;
+}
+
+.chart-error {
+  height: 400px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ff4d4f;
+  font-size: 14px;
+}
+
+/* ========== 风险详情 ========== */
+.no-risks {
+  text-align: center;
+  padding: 30px;
+  color: #52c41a;
+}
+
+.no-risks .icon {
+  font-size: 48px;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.risk-group {
+  margin-bottom: 20px;
+}
+
+.risk-group-title {
+  margin-bottom: 10px;
+  padding-bottom: 5px;
+  border-bottom: 2px solid currentColor;
+}
+
+.risk-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.risk-item {
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 15px;
+  border-left: 4px solid #ddd;
+  transition: background-color 0.2s;
+}
+
+.risk-item:hover {
+  background: #f0f0f0;
+}
+
+.risk-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.risk-badge {
+  padding: 2px 8px;
+  border-radius: 4px;
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.risk-category {
+  font-size: 12px;
+  color: #666;
+}
+
+.risk-description {
+  font-size: 14px;
+  margin-bottom: 8px;
+  line-height: 1.5;
+}
+
+.risk-location {
+  font-size: 12px;
+  color: #999;
+  margin-bottom: 4px;
+}
+
+.risk-quote {
+  font-size: 13px;
+  color: #666;
+  font-style: italic;
+  background: #f5f5f5;
+  padding: 8px;
+  border-radius: 4px;
+  margin-top: 8px;
+  border-left: 3px solid #ddd;
+}
+
+.risk-suggestion {
+  font-size: 13px;
+  color: #1890ff;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed #e6e6e6;
+}
+
+.risk-legal-basis {
+  font-size: 12px;
+  color: #999;
+  margin-top: 4px;
+}
+
+/* ========== 风险高亮文本 ========== */
+.highlighted-text {
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 15px;
+  overflow-x: auto;
+}
+
+.highlighted-text pre {
+  white-space: pre-wrap;
+  word-wrap: break-word;
+  font-size: 13px;
+  line-height: 1.8;
+  font-family: 'SF Mono', Monaco, 'Cascadia Code', monospace;
+}
+
+/* 风险高亮样式 */
+mark.risk-low {
+  background: #d9f7be;
+  padding: 1px 2px;
+  border-radius: 2px;
+  cursor: help;
+}
+
+mark.risk-medium {
+  background: #fffb8f;
+  padding: 1px 2px;
+  border-radius: 2px;
+  cursor: help;
+}
+
+mark.risk-high {
+  background: #ffe58f;
+  padding: 1px 2px;
+  border-radius: 2px;
+  cursor: help;
+}
+
+mark.risk-critical {
+  background: #ffccc7;
+  padding: 1px 2px;
+  border-radius: 2px;
+  cursor: help;
+}
+
+/* ========== 修改建议 ========== */
+.suggestions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.suggestion-item {
+  background: #fafafa;
+  border-radius: 8px;
+  padding: 15px;
+  border-left: 4px solid #ddd;
+  transition: background-color 0.2s;
+}
+
+.suggestion-item:hover {
+  background: #f0f0f0;
+}
+
+.suggestion-item[data-type="critical_fix"] {
+  border-left-color: #ff4d4f;
+}
+
+.suggestion-item[data-type="improvement"] {
+  border-left-color: #faad14;
+}
+
+.suggestion-item[data-type="review"] {
+  border-left-color: #fa8c16;
+}
+
+.suggestion-item[data-type="optimization"] {
+  border-left-color: #52c41a;
+}
+
+.suggestion-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.suggestion-icon {
+  font-size: 18px;
+}
+
+.suggestion-type {
+  font-size: 12px;
+  color: #666;
+}
+
+.suggestion-content {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.suggestion-related {
+  font-size: 12px;
+  color: #999;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px dashed #e6e6e6;
+}
+
+/* ========== 报告页脚 ========== */
+.report-footer {
+  background: #fafafa;
+  padding: 20px 30px;
+  text-align: center;
+  font-size: 12px;
+  color: #999;
+}
+
+.report-footer p {
+  margin-bottom: 5px;
+}
+
+.report-footer strong {
+  color: #1890ff;
+}
+
+/* ========== 响应式布局 ========== */
+@media screen and (max-width: 768px) {
+  body {
+    padding: 10px;
+  }
+
+  .report-header {
+    padding: 20px;
+  }
+
+  .report-header h1 {
+    font-size: 20px;
+  }
+
+  .section {
+    padding: 20px;
+  }
+
+  .summary-cards {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .card-value {
+    font-size: 24px;
+  }
+
+  .dimension-label {
+    width: 70px;
+    font-size: 12px;
+  }
+
+  .dimension-value {
+    width: 40px;
+    font-size: 12px;
+  }
+}
+
+/* ========== 打印样式 ========== */
+@media print {
+  body {
+    background: white;
+    padding: 0;
+  }
+
+  .report-container {
+    box-shadow: none;
+    border-radius: 0;
+  }
+
+  .section {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .risk-item,
+  .suggestion-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .report-header {
+    background: #1890ff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  .card-value {
+    color: #1890ff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  mark.risk-low,
+  mark.risk-medium,
+  mark.risk-high,
+  mark.risk-critical {
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+}
+
+/* 打印模式下的区块间距 */
+.printable .section {
+  break-inside: avoid;
+}
+
+.printable .risk-item,
+.printable .suggestion-item {
+  break-inside: avoid;
+}

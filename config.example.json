@@ -1,0 +1,75 @@
+{
+  "appName": "consent-form-risk-sonar",
+  "version": "1.0.0",
+  "mode": "development",
+  "debug": false,
+  "logLevel": "info",
+  "riskThresholds": {
+    "low": 25,
+    "medium": 50,
+    "high": 75,
+    "critical": 90
+  },
+  "llm": {
+    "model": "claude-sonnet-4-20250514",
+    "maxTokens": 4096,
+    "timeout": 60000,
+    "maxRetries": 3,
+    "baseRetryDelay": 1000,
+    "mockMode": false
+  },
+  "customRules": {
+    "enabledCategories": [
+      "vague_language",
+      "unilateral_terms",
+      "missing_disclosure",
+      "illegal_terms",
+      "format_issues",
+      "completeness",
+      "unfair_terms",
+      "hidden_risk"
+    ],
+    "customRiskPhrases": [],
+    "excludedPhrases": []
+  },
+  "analysis": {
+    "enableLLM": true,
+    "enableRuleEngine": true,
+    "enableSimilarity": true,
+    "enableHighlighter": true,
+    "generateHTML": true,
+    "generateMarkdown": true,
+    "generateJSON": true
+  },
+  "server": {
+    "port": 3000,
+    "host": "0.0.0.0",
+    "corsEnabled": true,
+    "corsOrigins": [
+      "http://localhost:3000",
+      "http://localhost:8080"
+    ],
+    "maxBodySize": "10mb",
+    "enableCompression": true
+  },
+  "cli": {
+    "defaultInputFormat": "txt",
+    "defaultOutputFormat": "json",
+    "verbose": false,
+    "quiet": false
+  },
+  "ruleEngine": {
+    "enableVaguePhrases": true,
+    "enableOneSidedTerms": true,
+    "enableIllegalTerms": true,
+    "enableCompleteness": true,
+    "enableFormatCompliance": true,
+    "enableMissingDisclosure": true,
+    "riskThresholds": {
+      "low": 25,
+      "medium": 50,
+      "high": 75,
+      "critical": 90
+    }
+  }
+}
